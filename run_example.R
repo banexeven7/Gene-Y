@@ -140,3 +140,5 @@ if (!is.null(results$summary)) {
   print(head(results$summary[, cols], 10), row.names = FALSE)
 }
 system(paste("open", shQuote(results_path)))   # opens results in Finder
+
+
